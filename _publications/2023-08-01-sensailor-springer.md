@@ -1,7 +1,7 @@
 ---
 title: "Autonomous Navigation for an Intelligent Sailboat - Sensailor"
 collection: publications
-category: manuscripts
+category: conferences
 permalink: /publication/2023-08-01-autonomous-navigation-sensailor
 excerpt: 'This paper presents the development of an autonomous navigation system for the intelligent sailboat Sensailor, utilizing Lidar and AI algorithms for path planning and obstacle avoidance.'
 date: 2023-08-01

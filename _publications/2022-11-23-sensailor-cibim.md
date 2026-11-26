@@ -1,7 +1,7 @@
 ---
 title: "Navegación Autónoma para un Velero Inteligente - Sensailor"
 collection: publications
-category: manuscripts
+category: conferences
 permalink: /publication/2022-11-23-cibim-sensailor
 excerpt: 'Este artículo presenta una arquitectura para la navegación autónoma de veleros, incluyendo mapeo, localización y evasión de obstáculos, con validación experimental en un prototipo de velero.'
 date: 2022-11-23

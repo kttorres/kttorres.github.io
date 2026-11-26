@@ -9,6 +9,8 @@ redirect_from:
 
 {% include base_path %}
 
+📄 **[Download the full CV (PDF)](/files/CV_Karen_Torres_Medina.pdf)**
+
 ---
 
 ## Education
@@ -17,6 +19,10 @@ redirect_from:
 
   **ESPOL - Escuela Superior Politécnica del Litoral**, *Guayaquil, Ecuador, 2023*
     * Focus on **robotics**, **AI**, and **Healthcare**.
+
+* **Certified UAV Remote Pilot**
+
+  **Dirección General de Aviación Civil (DGAC)**, *Ecuador, 2025*
 
 * **International Baccalaureate (IB) Diploma**
 
@@ -37,56 +43,39 @@ redirect_from:
 
 ## Work Experience
 
-* **Research Technician and Researcher**
+* **Teaching Technician** – Faculty of Electrical and Computer Engineering (FIEC), **ESPOL**, *Guayaquil, Ecuador*, Apr 2026 – Present
+  * Embedded Systems, Telematics Systems Programming, Telemetry and Cyber-Physical Systems; IoT and Telematics Systems Laboratory.
+  * LoRa/LoRaWAN nodes and gateways, ESP32, ESP32-CAM, Raspberry Pi and TinyML lab projects (health, irrigation, air quality, weather telemetry).
+  * Tutor of community-service practicums (prácticas comunitarias).
 
-  **Smart Environments Technologies Lab (TAI)**
-  **CTI - ESPOL**, *Guayaquil, Ecuador*
-  Sept 2024 – Present
-  * Duties: Develop prototypes and software for research projects focused on **TinyML**, **autonomous systems**, and **robotics**. Supervise prototyping, create datasets, and assist in preparing research proposals.  
-  * Supervisor: Dra. María I. Mera
-  
-* **International Project Engineer**
+* **Researcher Engineer** – Smart Environments Technologies Lab (TAI), **CTI-ESPOL**, *Guayaquil, Ecuador*, Sep 2024 – Present
+  * ARIES multi-UAV system: PyBullet simulation, MAPPO (LSTM + safety shield, Ray RLlib), frontier exploration, ROS 2 validation pipelines.
+  * Benchmark of 15 YOLO variants for real-time crack/spalling detection; UAV photogrammetry campaigns; 3D point clouds.
+  * OptiTrack hand-gesture dataset for HRI; PCB/embedded hardware; 3D printing and laser cutting; Air Quality Monitoring Totem; NFC/QR inventory system; AR fire-safety training system.
+  * Led 12 multidisciplinary research projects. Supervisor: Dra. María I. Mera.
 
-  **KSB**, *Guayaquil, Ecuador*
-  Jan 2024 – Aug 2024
-  * Duties: Led international engineering projects in **mechatronics** to optimize operations across industries, including energy, water management, and automation. Designed robotic systems for operational improvements. 
- I worked closely with **multidisciplinary teams** to implement sustainable and efficient solutions.
+* **Project Engineer** – **KSB**, *Guayaquil, Ecuador*, Jan 2024 – Aug 2024
+  * Engineering projects (USD 10k–50k) for municipal and industrial clients using SAP; pumps, booster systems and control panels; supplier and stakeholder negotiation.
 
+* **Robotics Teacher** – **Estudio de Innovación**, *Guayaquil, Ecuador*, Jul 2023 – Dec 2023
+  * Hardware fundamentals and programming for 110 students; projects from concept to prototype.
 
-* **Robotics Teacher**
+* **Research Assistant (ad honorem)** – **ESPOL**, *Guayaquil, Ecuador*, Apr 2022 – Mar 2023
+  * Sensailor autonomous sailboat (LiDAR + vision, path planning on NVIDIA Jetson); intelligent manufacturing systems with Industrial Internet platforms. Supervisor: Dr. Marcelo Fajardo.
 
-  **EDUCAR**, *Guayaquil, Ecuador*
-  Jul 2023 – Dec 2023
-  * Duties: Taught **robotics** and **AI** to high school students. Led hands-on projects using **STEAM** to foster creativity and critical thinking. Focused on **AI**, **programming**, and **robotics** education.
-  
-* **Research Assistant**
-
-  **ESPOL**, *Guayaquil, Ecuador*
-  Apr 2022 – May 2023
-  * Duties: Developed **autonomous navigation systems** for unmanned vehicles, incorporating **SLAM** and **obstacle detection**. Contributed to research on integrating **AI** and **robotics** for practical applications.
-  * Supervisor: Dr. Marcelo Fajardo
-  
-* **Mechatronic Design Assistant**
-
-  **Robotilsa S.A.**, *Guayaquil, Ecuador*
-  Feb 2022 – Jul 2022
-  * Duties: Assisted in mechatronic design projects, focusing on robotic systems for industrial applications. Supported design and analysis of robotic arms and automated systems.
+* **R&D Assistant** – **Robotilsa S.A.**, *Guayaquil, Ecuador*, Feb 2022 – Jul 2022
+  * Robotic arms and automated systems; air-quality monitor and peristaltic pump for mining; OpenCV rock classification; PCB design (Altium, KiCad, Proteus).
 
 ---
 
 ## Skills
 
-* **Programming Languages**: Python, C++, Java, JavaScript, MATLAB
-* **Machine Learning**: TensorFlow, PyTorch, Keras, OpenCV
-  * **Convolutional Neural Networks (CNN)**
-  * **Reinforcement Learning (DRL, DQN)**
-* **Embedded Systems**: Arduino, ESP32, Raspberry Pi, STM32
-* **AI & Robotics**: SLAM, Neural Networks, Autonomous Vehicles, AI-based Control Systems
-* **TinyML**: Edge device deployment, low-power AI solutions, real-time processing
-* **IoT & Smart Environments**: Integration of IoT solutions for energy efficiency and automation
-* **3D Modeling & Design**: Autodesk Inventor, Fusion 360, Tinkercad
-* **Tools & Software**: Jupyter Notebook, Visual Studio Code, Anaconda, Google Colab, MATLAB, FlexSim
-* **Other**: Power BI, MySQL, SAP, Microsoft Office, Android Studio, Git/GitHub
+* **Programming**: Python, C/C++ (Embedded C), Java, MATLAB, HTML/CSS; Git, Linux, containerization
+* **AI & Computer Vision**: PyTorch, TensorFlow, Keras, OpenCV, YOLO; CNNs, RNNs/LSTM; RL (PPO, MAPPO, TRPO, SAC, Ray RLlib); Edge AI, TinyML
+* **Robotics & Simulation**: ROS, ROS 2, PyBullet, FlexSim; SLAM, motion planning, aerial robotics, photogrammetry, CloudCompare; OptiTrack
+* **Embedded, IoT & Telemetry**: ESP32, ESP32-CAM, Raspberry Pi, Arduino, NVIDIA Jetson, STM32; LoRa/LoRaWAN & gateways; Grafana, Prometheus, Power BI; TIA Portal
+* **Fabrication**: PCB design (Altium, KiCad, OrCAD, Proteus, Fritzing), 3D printing, laser cutting; Fusion 360, SolidWorks, Inventor, AutoCAD
+* **Other**: SAP, MySQL, Jupyter, Google Colab, Android Studio
 
 ---
 

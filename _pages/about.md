@@ -1,78 +1,56 @@
 ---
 permalink: /
-title: "Karen Torres-Medina | Robotics, AI, TinyML, and Autonomous Vehicles"
+title: "Karen Torres-Medina | Robotics, Cyber-Physical Systems, Computer Vision & Edge AI"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-Welcome to the personal website of **Karen Torres-Medina**, a **Mechatronics Engineer**, **AI Researcher**, and **Robotics Enthusiast** with a passion for advancing technology through **autonomous systems**, **TinyML**, and **IoT**. Currently, I am working as a **Research Technician and Researcher** at the **Smart Environments Technologies Lab (TAI)** at **ESPOL**, where I focus on cutting-edge research in **TinyML**, **robotics**, and **autonomous vehicles**.
+I am a **Mechatronics Engineer** (ESPOL, 2023), **Teaching Technician** at the Faculty of Electrical and Computer Engineering (FIEC) and **Researcher Engineer** at the **Smart Environments Technologies Lab (TAI)** of **ESPOL**, Ecuador. My work sits at the intersection of **robotics, simulation, computer vision, Edge AI/TinyML and IoT**, with the goal of building intelligent, human-centered systems with real social impact.
 
-This site showcases my academic journey, professional achievements, and ongoing research in robotics and artificial intelligence. Through projects involving **unmanned autonomous vehicles**, **edge devices**, and **machine learning**, I aim to contribute to the development of smarter, more efficient systems that can revolutionize industries such as healthcare, transportation, and robotics.
-
----
-
-## My Research Focus
-I am currently developing **TinyML-based solutions** for embedded systems, working on autonomous vehicles, and exploring the integration of **AI** and **robotics** for real-world applications. Some of the key areas of my research include:
-- **Unmanned Autonomous Vehicles**: Developing systems for **obstacle detection**, **SLAM (Simultaneous Localization and Mapping)**, and autonomous navigation.
-- **TinyML**: Implementing machine learning models directly on low-power, resource-constrained **edge devices** for real-time processing.
-- **IoT**: Exploring **Internet of Things (IoT)** solutions for smart environments and sustainable technology.
-- **AI in Robotics**: Utilizing **AI** to improve the functionality and autonomy of robotic systems, particularly in applications such as prosthetics, robotics in healthcare, and autonomous vehicles.
-
-## Teaching & Mentoring
-In addition to my research, I have had the opportunity to teach **robotics** to high school and university students. My classes have been centered around engaging students in **hands-on projects** using platforms like **STEAM** and introducing them to foundational topics in **AI**, **machine learning**, and **robotics**. I believe in fostering creativity and critical thinking through practical exercises that bridge the gap between theory and real-world applications.
+📄 [Download my CV (PDF)](/files/CV_Karen_Torres_Medina.pdf) · 🎬 [Projects & evidence](/portfolio/)
 
 ---
 
-## Research Experience
-
-### **Research Technician and Researcher at TAI - ESPOL**  
-*Guayaquil, Ecuador | 2024 – Present*  
-### **Research Technician and Researcher at TAI - ESPOL**  
-*Guayaquil, Ecuador | Sept 2024 – Present*  
-At **TAI - ESPOL**, I focus on the development of **prototypes** and **software** for advanced **research projects** in the **Smart Environments Technologies Lab**. My work is heavily centered around the **hardware design** and **development of printed circuit boards (PCBs)** and **embedded systems**. I am responsible for designing and testing hardware components, ensuring that they integrate seamlessly into the overall research systems.
-
-I also oversee the **operation and maintenance** of **hardware prototyping equipment**, ensuring that all tools and devices are in optimal working condition to support ongoing experimental work. This is crucial for maintaining the accuracy and reliability of the systems we develop.
-
-In addition, I create **datasets** and develop **applications** using cutting-edge **artificial intelligence (AI)** and **TinyML** techniques. These solutions are applied to **machine learning** models that are used for real-time data processing and decision-making in **IoT systems**. I work closely with my team to design intelligent systems capable of adapting to dynamic environments.
-
-I assist in preparing **research project proposals** and conduct **literature reviews**, helping to shape the direction of research within the group. This includes identifying gaps in existing knowledge and proposing innovative solutions to address those challenges. 
-
-As part of my role, I also **direct projects** and **supervise prototyping** within a multidisciplinary team. This involves coordinating with various specialists, ensuring that project milestones are met, and that all work is aligned with the overall research objectives.
-
-Finally, I actively contribute to the academic side of our projects by **authoring and publishing scientific articles**. I assist in the preparation and submission of papers to various **conferences** and **journals**, helping to communicate our research findings to the wider scientific community.
-
-### **Research Assistant (Ad Honorem) - ESPOL**  
-*Guayaquil, Ecuador | 2021 – 2023*  
-As an **ad honorem research assistant** at **ESPOL**, I participated in several high-impact research projects focused on **robotics** and **autonomous navigation**. My work involved developing **intelligent control strategies** for **autonomous sailboats**, incorporating **TensorFlow**, **YOLO**, and **SLAM** to enable the boat to autonomously navigate and avoid obstacles. I also worked on preparing research papers, contributing to the **IEEE Ibero-American Congress of Mechanical Engineering** where I presented a paper on autonomous sailboat navigation. This experience helped me refine my skills in **AI**, **machine learning**, and **robotics**, while also improving my ability to communicate complex technical concepts through research publications and conference presentations.
-
-### **Mechatronic Design Assistant - Robotilsa S.A.**  
-*Guayaquil, Ecuador | Feb 2022 – Jul 2022*  
-At **Robotilsa S.A.**, I participated in mechatronic design projects where I collaborated in the development and testing of **robotic systems** for various industrial applications. My work focused on **system integration** and **mechanical design**, applying my skills in **AI** to optimize performance and enhance the functionality of robotic systems. I also worked on creating **Printed Circuit Boards (PCBs)** for **robotic systems** and **flexible manufacturing systems**, improving the efficiency and reliability of automated production lines. 
-
-
-## Key Projects and Achievements
-
-- **Autonomous Sailboat Navigation**: Developing a system for **unmanned autonomous vehicles** to navigate autonomously using **SLAM** and **obstacle detection** for sailboats using **AI**, **SLAM**, and **YOLO** for obstacle detection and autonomous movement.
-  
-- **Robotic Prosthesis Development**: Designed and implemented a **robotic prosthesis** using **myoelectric sensors** and **oximetry**, applying **AI** to interpret sensor data and control the prosthetic movement. This work was part of my thesis, where I utilized **reinforcement learning** to optimize the control of the prosthesis.
-  
-- **AI-Based Pneumonia Detection System**: Developed a **CNN**-based system for **pneumonia detection**, applying **deep learning** techniques to analyze medical data and provide accurate diagnosis.
-  
-
-### **Thesis: Robotic Prosthesis with EMG and Oximetry Sensors**
-For my **thesis**, I developed a **robotic prosthesis** controlled by **EMG signals** (electromyographic signals) and **oximetry sensors**. The challenge was to train a **reinforcement learning** agent to interpret these signals and generate precise control commands for the prosthesis. The key steps included:
-- Data collection: **EMG signals** were gathered and paired with the intended prosthetic movements.
-- Signal processing: The raw **EMG signals** were filtered, normalized, and segmented into time windows.
-- Reinforcement learning: Defined the **learning environment** where the agent (neural network) interacted with the prosthesis, using **reward functions** to guide learning.
-- Evaluation: The agent was trained using **PPO**, **TRPO**, and **SAC** algorithms, achieving real-time control and precise manipulation of the prosthetic.
-
-These projects, combined with my academic background and hands-on experience, have shaped my expertise in **robotics**, **AI**, and **TinyML**, allowing me to contribute to innovative solutions in autonomous systems, prosthetics, and AI-driven technologies.
+## News
+* **2026** – Poster and live drone demo of **ARIES** at the ESPOL research exhibition (Decanato de Investigación).
+* **2026** – Awarded the **SALA Scholarship** (Summit of AI in Latin America).
+* **Apr 2026** – Started as **Teaching Technician** at FIEC-ESPOL: Embedded Systems, Telematics Systems Programming, Telemetry and Cyber-Physical Systems.
+* **2025** – **ARIES** published in the ACM UbiComp/ISWC 2025 Companion; *It's a Big Tiny(ML) World in Industry 4.0 and 5.0* at ICACS 2025.
+* **2025** – Winner speaker at **MINKA 2025**, Andean–Norandino Workshop on Collective Robotics. Certified UAV remote pilot (DGAC Ecuador).
+* **2024** – Poster at the **IBM IEEE CAS/EDS AI Compute Symposium**, Yorktown Heights, NY.
 
 ---
-## Future Goals
 
-I am deeply interested in continuing to push the boundaries of **TinyML** and **AI** in embedded systems. My future projects will focus on integrating machine learning into small, efficient devices for a variety of applications, from robotics to healthcare solutions. I am also committed to advancing the development of autonomous systems.
+## Research interests
+* **Simulation-based validation and digital twins of robotic / cyber-physical systems** (PyBullet, ROS 2).
+* **Multi-robot systems and multi-agent reinforcement learning** (MAPPO, safety shields).
+* **Computer vision for inspection** – real-time defect detection (cracks, spalling) on constrained hardware.
+* **Edge AI / TinyML and IoT telemetry** – LoRa/LoRaWAN, ESP32, Raspberry Pi.
+* **Human–robot interaction** – motion capture (OptiTrack) datasets, prosthetics.
+
+## Featured projects
+| Project | Highlights | Evidence |
+|---|---|---|
+| [ARIES – multi-UAV inspection](/portfolio/aries/) | PyBullet, MAPPO + LSTM + shield (Ray RLlib, ~8M steps), frontier exploration | Videos, training curves, maps |
+| [Defect detection with YOLO](/portfolio/defect-detection/) | 15 YOLO variants benchmarked, field UAV flights | Field and onboard videos |
+| [3D point clouds](/portfolio/point-cloud/) | Indoor reconstruction, CloudCompare | Video |
+| [IoT & LoRaWAN lab](/portfolio/iot-lorawan-lab/) | LoRaWAN nodes & gateways, ESP32/ESP32-CAM, Raspberry Pi, TinyML | Teaching lab |
+| [OptiTrack HRI dataset](/portfolio/optitrack-dataset/) | Motion-capture hand gestures, pose ground truth | Dataset |
+| [Rapid prototyping](/portfolio/rapid-prototyping/) | PCBs, 3D printing, laser cutting, prostheses & orthoses | Prototypes |
+| [Myoelectric prosthesis](/portfolio/myoelectric-prosthesis/) | EMG + PPG sensor fusion, 93% accuracy | Journal paper |
+| [Sensailor](/portfolio/sensailor/) | LiDAR + vision, path planning on Jetson | Springer chapter |
 
 ---
+
+## Experience
+* **Teaching Technician** – FIEC, ESPOL · *Apr 2026 – present*. Embedded Systems, Telematics Systems Programming, Telemetry, Cyber-Physical Systems; IoT & Telematics Lab; tutor of community-service practicums.
+* **Researcher Engineer** – TAI, ESPOL · *Sep 2024 – present*. UAV swarms, simulation, computer vision, PCB/embedded hardware, datasets; led 12 multidisciplinary research projects.
+* **Project Engineer** – KSB · *Jan – Aug 2024*. Pumping/booster systems and control panels for municipal and industrial clients (SAP).
+* **Robotics Teacher** – Estudio de Innovación · *Jul – Dec 2023*. 110 students.
+* **Research Assistant** – ESPOL · *2022 – 2023*. Sensailor autonomous sailboat; intelligent manufacturing systems.
+* **R&D Assistant** – Robotilsa S.A. · *Feb – Jul 2022*. Robotic arms and automated systems, mining-sector devices, PCBs, computer vision.
+
+## Awards
+SALA Scholarship (2026) · Winner, ESPOL innovation programme *Innovacción* (6th ed.) · Winner speaker, MINKA 2025 · IdeaCamp Science & Technology accreditation · First female President of the AI Club (CIAP) · Best Embedded Systems Project (ESPOL) · IB Diploma.
