@@ -54,6 +54,7 @@ redirect_from:
   * Benchmark of 15 YOLO variants for real-time crack/spalling detection; UAV photogrammetry campaigns; 3D point clouds.
   * DJI Matrice 100, Crazyflie 2.x and Tello platforms; EMG (Myo) and EEG (Emotiv EPOC+) acquisition.
   * 21-camera OptiTrack calibration and hand-gesture dataset for HRI; PCB/embedded hardware; 3D printing and laser cutting; Air Quality Monitoring Totem; NFC/QR inventory system; AR fire-safety training system.
+  * Lab lead of the Robotics Laboratory and the Visualization Laboratory at CTI.
   * Led 12 multidisciplinary research projects. Supervisor: Dra. María I. Mera.
 
 * **Project Engineer** – **KSB**, *Guayaquil, Ecuador*, Jan 2024 – Aug 2024
