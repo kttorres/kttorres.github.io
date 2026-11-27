@@ -11,7 +11,7 @@ location: "Guayaquil, Ecuador"
 Since April 2026 I work as **Teaching Technician** at FIEC-ESPOL, supporting the courses:
 
 * **Embedded Systems**
-* **Telematics Systems Programming (PST)** – including participation in the reform of the course laboratory practices
+* **Telematics Systems Programming (PST)** – I authored the course laboratory guides
 * **Telemetry**
 * **Cyber-Physical Systems**
 

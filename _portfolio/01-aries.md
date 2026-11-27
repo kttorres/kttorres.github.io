@@ -5,10 +5,19 @@ collection: portfolio
 permalink: /portfolio/aries/
 ---
 
-**Role:** lead author / researcher engineer, Smart Environments Technologies Lab (TAI), ESPOL · 2024 – present
+**Role:** lead author / researcher engineer, CTI-ESPOL – Smart Environments Technologies Lab (TAI) · 2024 – present
 **Paper:** [ACM UbiComp/ISWC 2025 Companion](https://dl.acm.org/doi/abs/10.1145/3714394.3756181)
 
 ARIES combines a single UAV for exterior reconnaissance with a cooperative swarm of small UAVs for interior exploration and structural damage inspection of buildings after a disaster.
+
+### 0. Architecture and platforms
+* **Exterior inspection:** DJI Matrice 100 with sensor payload.
+* **Interior inspection:** Bitcraze Crazyflie 2.x swarm with Multi-ranger deck and thermal camera, connected to a ground-control station and local server.
+* **Swarm path optimisation** (RRT\*, A\*, Voronoi) and **dynamic navigation** with artificial potential fields; **YOLO** for human detection.
+
+![DJI Matrice 100](/images/projects/dji-matrice100.jpg){: width="300"}
+
+<video controls muted loop playsinline preload="metadata" poster="/images/projects/crazyflie-test-poster.jpg" style="width:100%;max-width:820px"><source src="/files/videos/crazyflie-test.mp4" type="video/mp4"></video>
 
 ### 1. Simulation environments (PyBullet)
 Custom PyBullet arenas with obstacles and indoor layouts are used to train and validate the swarm before real flights.
@@ -33,6 +42,8 @@ A shared PPO policy (MAPPO) with LSTM memory and a safety shield was trained wit
 </details>
 
 ### 3. Frontier exploration and point-of-interest inspection
+![Frontier exploration running in PyBullet with live exploration map](/images/projects/pybullet-frontier-workstation.jpg)
+
 Occupancy-grid mapping with frontier-based exploration; each agent's path and the inspected points of interest are shown (71.4% of the area explored at 40.3 s, target found).
 
 ![Frontier exploration map](/images/projects/frontier-exploration-map.png)

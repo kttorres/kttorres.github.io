@@ -4,7 +4,7 @@ collection: talks
 type: "Poster"
 permalink: /talks/2026-aries-poster-espol
 venue: "ESPOL – Decanato de Investigación"
-date: 2026-11-26
+date: 2026-08-01
 location: "Guayaquil, Ecuador"
 ---
 

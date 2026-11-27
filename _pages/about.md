@@ -7,14 +7,14 @@ redirect_from:
   - /about.html
 ---
 
-I am a **Mechatronics Engineer** (ESPOL, 2023), **Teaching Technician** at the Faculty of Electrical and Computer Engineering (FIEC) and **Researcher Engineer** at the **Smart Environments Technologies Lab (TAI)** of **ESPOL**, Ecuador. My work sits at the intersection of **robotics, simulation, computer vision, Edge AI/TinyML and IoT**, with the goal of building intelligent, human-centered systems with real social impact.
+I am a **Mechatronics Engineer** (ESPOL, 2023), **Teaching Technician** at the Faculty of Electrical and Computer Engineering (FIEC) and **Researcher** at **CTI-ESPOL** (Smart Environments Technologies Lab, TAI) since 2024, at **ESPOL**, Ecuador. My work sits at the intersection of **robotics, simulation, computer vision, Edge AI/TinyML and IoT**, with the goal of building intelligent, human-centered systems with real social impact.
 
 📄 [Download my CV (PDF)](/files/CV_Karen_Torres_Medina.pdf) · 🎬 [Projects & evidence](/portfolio/)
 
 ---
 
 ## News
-* **2026** – Poster and live drone demo of **ARIES** at the ESPOL research exhibition (Decanato de Investigación).
+* **Aug 2026** – Poster and live drone demo of **ARIES** at the ESPOL research exhibition (Decanato de Investigación).
 * **2026** – Awarded the **SALA Scholarship** (Summit of AI in Latin America).
 * **Apr 2026** – Started as **Teaching Technician** at FIEC-ESPOL: Embedded Systems, Telematics Systems Programming, Telemetry and Cyber-Physical Systems.
 * **2025** – **ARIES** published in the ACM UbiComp/ISWC 2025 Companion; *It's a Big Tiny(ML) World in Industry 4.0 and 5.0* at ICACS 2025.
@@ -28,16 +28,16 @@ I am a **Mechatronics Engineer** (ESPOL, 2023), **Teaching Technician** at the F
 * **Multi-robot systems and multi-agent reinforcement learning** (MAPPO, safety shields).
 * **Computer vision for inspection** – real-time defect detection (cracks, spalling) on constrained hardware.
 * **Edge AI / TinyML and IoT telemetry** – LoRa/LoRaWAN, ESP32, Raspberry Pi.
-* **Human–robot interaction** – motion capture (OptiTrack) datasets, prosthetics.
+* **Human–robot interaction** – motion capture (OptiTrack), EMG (Myo), EEG (Emotiv EPOC+), prosthetics.
 
 ## Featured projects
 | Project | Highlights | Evidence |
 |---|---|---|
-| [ARIES – multi-UAV inspection](/portfolio/aries/) | PyBullet, MAPPO + LSTM + shield (Ray RLlib, ~8M steps), frontier exploration | Videos, training curves, maps |
+| [ARIES – multi-UAV inspection](/portfolio/aries/) | DJI Matrice 100 + Crazyflie swarm, PyBullet, MAPPO + LSTM + shield (Ray RLlib, ~8M steps), frontier exploration | Videos, training curves, maps |
 | [Defect detection with YOLO](/portfolio/defect-detection/) | 15 YOLO variants benchmarked, field UAV flights | Field and onboard videos |
 | [3D point clouds](/portfolio/point-cloud/) | Indoor reconstruction, CloudCompare | Video |
 | [IoT & LoRaWAN lab](/portfolio/iot-lorawan-lab/) | LoRaWAN nodes & gateways, ESP32/ESP32-CAM, Raspberry Pi, TinyML | Teaching lab |
-| [OptiTrack HRI dataset](/portfolio/optitrack-dataset/) | Motion-capture hand gestures, pose ground truth | Dataset |
+| [Motion capture & biosignals](/portfolio/optitrack-dataset/) | 21-camera OptiTrack, Myo EMG, Emotiv EEG | Photos, video |
 | [Rapid prototyping](/portfolio/rapid-prototyping/) | PCBs, 3D printing, laser cutting, prostheses & orthoses | Prototypes |
 | [Myoelectric prosthesis](/portfolio/myoelectric-prosthesis/) | EMG + PPG sensor fusion, 93% accuracy | Journal paper |
 | [Sensailor](/portfolio/sensailor/) | LiDAR + vision, path planning on Jetson | Springer chapter |
@@ -45,8 +45,8 @@ I am a **Mechatronics Engineer** (ESPOL, 2023), **Teaching Technician** at the F
 ---
 
 ## Experience
-* **Teaching Technician** – FIEC, ESPOL · *Apr 2026 – present*. Embedded Systems, Telematics Systems Programming, Telemetry, Cyber-Physical Systems; IoT & Telematics Lab; tutor of community-service practicums.
-* **Researcher Engineer** – TAI, ESPOL · *Sep 2024 – present*. UAV swarms, simulation, computer vision, PCB/embedded hardware, datasets; led 12 multidisciplinary research projects.
+* **Teaching Technician** – FIEC, ESPOL · *Apr 2026 – present*. Embedded Systems, Telematics Systems Programming, Telemetry, Cyber-Physical Systems; author of the PST lab guides; IoT & Telematics Lab; tutor of community-service practicums (Arduino, Tinkercad, Wokwi).
+* **Researcher Engineer** – CTI-ESPOL (TAI) · *Sep 2024 – present*. UAV swarms, simulation, computer vision, PCB/embedded hardware, datasets; led 12 multidisciplinary research projects.
 * **Project Engineer** – KSB · *Jan – Aug 2024*. Pumping/booster systems and control panels for municipal and industrial clients (SAP).
 * **Robotics Teacher** – Estudio de Innovación · *Jul – Dec 2023*. 110 students.
 * **Research Assistant** – ESPOL · *2022 – 2023*. Sensailor autonomous sailboat; intelligent manufacturing systems.

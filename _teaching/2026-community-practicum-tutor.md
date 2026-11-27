@@ -8,8 +8,7 @@ date: 2026-04-02
 location: "Guayaquil, Ecuador"
 ---
 
-I tutor student teams in ESPOL's community-service practicums, where engineering students develop IoT and technology solutions with social and environmental impact for local communities.
+I tutor ESPOL student teams in community-service practicums where they teach **Arduino programming** and **circuit design and simulation with Tinkercad and Wokwi** to community participants.
 
-<!-- TODO (Karen): add the name of each practicum / community partner, the semester, number of students,
-     and 1–3 photos per project in /images/projects/ , e.g.
-     ![Practicum photo](/images/projects/practicum-XXXX.jpg) -->
+<!-- TODO (Karen): add photos of the practicum sessions here, e.g.
+     ![Practicum session](/images/projects/practicum-01.jpg) -->

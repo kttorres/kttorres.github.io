@@ -46,12 +46,14 @@ redirect_from:
 * **Teaching Technician** – Faculty of Electrical and Computer Engineering (FIEC), **ESPOL**, *Guayaquil, Ecuador*, Apr 2026 – Present
   * Embedded Systems, Telematics Systems Programming, Telemetry and Cyber-Physical Systems; IoT and Telematics Systems Laboratory.
   * LoRa/LoRaWAN nodes and gateways, ESP32, ESP32-CAM, Raspberry Pi and TinyML lab projects (health, irrigation, air quality, weather telemetry).
-  * Tutor of community-service practicums (prácticas comunitarias).
+  * Author of the Telematics Systems Programming (PST) laboratory guides.
+  * Tutor of community-service practicums: Arduino, Tinkercad and Wokwi.
 
-* **Researcher Engineer** – Smart Environments Technologies Lab (TAI), **CTI-ESPOL**, *Guayaquil, Ecuador*, Sep 2024 – Present
+* **Researcher Engineer** – **CTI-ESPOL**, Smart Environments Technologies Lab (TAI), *Guayaquil, Ecuador*, Sep 2024 – Present
   * ARIES multi-UAV system: PyBullet simulation, MAPPO (LSTM + safety shield, Ray RLlib), frontier exploration, ROS 2 validation pipelines.
   * Benchmark of 15 YOLO variants for real-time crack/spalling detection; UAV photogrammetry campaigns; 3D point clouds.
-  * OptiTrack hand-gesture dataset for HRI; PCB/embedded hardware; 3D printing and laser cutting; Air Quality Monitoring Totem; NFC/QR inventory system; AR fire-safety training system.
+  * DJI Matrice 100, Crazyflie 2.x and Tello platforms; EMG (Myo) and EEG (Emotiv EPOC+) acquisition.
+  * 21-camera OptiTrack calibration and hand-gesture dataset for HRI; PCB/embedded hardware; 3D printing and laser cutting; Air Quality Monitoring Totem; NFC/QR inventory system; AR fire-safety training system.
   * Led 12 multidisciplinary research projects. Supervisor: Dra. María I. Mera.
 
 * **Project Engineer** – **KSB**, *Guayaquil, Ecuador*, Jan 2024 – Aug 2024
