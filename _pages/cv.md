@@ -46,7 +46,7 @@ redirect_from:
 * **Teaching Technician** – Faculty of Electrical and Computer Engineering (FIEC), **ESPOL**, *Guayaquil, Ecuador*, Apr 2026 – Present
   * Embedded Systems, Telematics Systems Programming, Telemetry and Cyber-Physical Systems; IoT and Telematics Systems Laboratory.
   * LoRa/LoRaWAN nodes and gateways, ESP32, ESP32-CAM, Raspberry Pi and TinyML lab projects (health, irrigation, air quality, weather telemetry).
-  * Author of the Telematics Systems Programming (PST) laboratory guides.
+  * Telematics Systems Programming (PST): REST APIs, FastAPI backends, cloud deployment, MQTT and LoRa labs.
   * Tutor of community-service practicums: Arduino, Tinkercad and Wokwi.
 
 * **Researcher Engineer** – **CTI-ESPOL**, Smart Environments Technologies Lab (TAI), *Guayaquil, Ecuador*, Sep 2024 – Present

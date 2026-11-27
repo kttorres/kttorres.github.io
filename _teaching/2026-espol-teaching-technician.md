@@ -11,7 +11,7 @@ location: "Guayaquil, Ecuador"
 Since April 2026 I work as **Teaching Technician** at FIEC-ESPOL, supporting the courses:
 
 * **Embedded Systems**
-* **Telematics Systems Programming (PST)** – I authored the course laboratory guides:
+* **Telematics Systems Programming (PST)** – lab sessions on
   REST APIs with Postman and Wireshark (HTTP vs HTTPS), FastAPI backends with SQLite persistence and Chart.js dashboards,
   token-authenticated cloud deployment (Render/Supabase, Vercel, GitHub), MQTT with Mosquitto (topic design, QoS),
   and LoRa P2P field experiments on campus (Heltec WiFi LoRa 32, Dragino LPS8-V2 gateway; SF7 vs SF12, RSSI, SNR, PDR)
