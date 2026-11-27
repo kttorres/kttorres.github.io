@@ -11,7 +11,10 @@ permalink: /portfolio/aries/
 ARIES combines a single UAV for exterior reconnaissance with a cooperative swarm of small UAVs for interior exploration and structural damage inspection of buildings after a disaster.
 
 ### 0. Architecture and platforms
-* **Exterior inspection:** DJI Matrice 100 with sensor payload.
+
+![ARIES architecture](/images/projects/aries-architecture.jpg)
+
+* **Exterior inspection:** DJI Matrice 100 with onboard Raspberry Pi, Zenmuse X3 camera and DJI Guidance System: initial flyover with 3D environment reconstruction, waypoint generation, TSP path planning and D\* Lite path updates while searching for damage.
 * **Interior inspection:** Bitcraze Crazyflie 2.x swarm with Multi-ranger deck and thermal camera, connected to a ground-control station and local server.
 * **Swarm path optimisation** (RRT\*, A\*, Voronoi) and **dynamic navigation** with artificial potential fields; **YOLO** for human detection.
 
@@ -40,6 +43,11 @@ A shared PPO policy (MAPPO) with LSTM memory and a safety shield was trained wit
 ![MAPPO training run](/images/projects/mappo-training-run-d.png)
 
 </details>
+
+### Swarm path planning: RRT vs RRT\*
+Planning was evaluated for swarms of 2, 4, 6 and 8 drones.
+
+![RRT swarm planning](/images/projects/swarm-rrt.jpg){: width="48%"} ![RRT* swarm planning](/images/projects/swarm-rrt-star.jpg){: width="48%"}
 
 ### 3. Frontier exploration and point-of-interest inspection
 ![Frontier exploration running in PyBullet with live exploration map](/images/projects/pybullet-frontier-workstation.jpg)
