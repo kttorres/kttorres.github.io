@@ -10,7 +10,11 @@ location: "Guayaquil, Ecuador"
 
 Since April 2026 I work as **Teaching Technician** at FIEC-ESPOL, supporting the courses:
 
-* **Embedded Systems**
+* **Embedded Systems** – the 12 lab practices of the [course lab site](https://blog.espol.edu.ec/sistemasdigitalesfiec/practicas/):
+  development environment (VS Code/PlatformIO); bare-metal AVR C on the ATmega328P (GPIO, push buttons, stepper motors, 7-segment displays);
+  ESP32 EEPROM and Wi-Fi access-point provisioning, internal/external interrupts and state machines, ADC/DAC/PWM and motor control,
+  UART, SPI (RFID reader, 8×8 LED matrix), I2C (OLED and LCD) and Bluetooth, FreeRTOS multitasking;
+  Raspberry Pi with Python (GPIO, PWM, interrupts), serial link between Raspberry Pi and ATmega, and cloud IoT with Ubidots and ThingSpeak
 * **Telematics Systems Programming (PST)** – lab sessions on
   REST APIs with Postman and Wireshark (HTTP vs HTTPS), FastAPI backends with SQLite persistence and Chart.js dashboards,
   token-authenticated cloud deployment (Render/Supabase, Vercel, GitHub), MQTT with Mosquitto (topic design, QoS),
@@ -26,4 +30,4 @@ I oversee the **IoT and Telematics Systems Laboratory**, where students build co
 * Microcontrollers and single-board computers: **ESP32**, **ESP32-CAM**, **Raspberry Pi**, **Arduino**.
 * **Edge AI / TinyML** models running on-device, and dashboards for remote telemetry.
 
-I design the hands-on lab exercises and supervise student projects that apply these technologies to sustainability-oriented, real-world problems. See the [IoT & LoRaWAN lab page](/portfolio/iot-lorawan-lab/).
+I run the hands-on lab sessions and supervise student projects that apply these technologies to sustainability-oriented, real-world problems. See the [IoT & LoRaWAN lab page](/portfolio/iot-lorawan-lab/).
