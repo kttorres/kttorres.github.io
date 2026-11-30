@@ -46,7 +46,7 @@ I am a **Mechatronics Engineer** (ESPOL, 2023), **Teaching Technician** at the F
 
 ## Experience
 * **Teaching Technician** – FIEC, ESPOL · *Apr 2026 – present*. Embedded Systems, Telematics Systems Programming, Telemetry, Cyber-Physical Systems; IoT & Telematics Lab; tutor of community-service practicums (Arduino, Tinkercad, Wokwi).
-* **Researcher Engineer** – CTI-ESPOL (TAI) · *Sep 2024 – present*. Lab lead of the Robotics and Visualization Laboratories. UAV swarms, simulation, computer vision, PCB/embedded hardware, datasets; led 12 multidisciplinary research projects.
+* **Researcher Engineer** – CTI-ESPOL (TAI) · *Sep 2024 – present*. Technical lead of the Robotics and Visualization Laboratories; supervised 12 projects of lab assistants, interns and thesis students on behalf of the lab director. Drone swarms, simulation, computer vision, embedded hardware, datasets.
 * **Project Engineer** – KSB · *Jan – Aug 2024*. Pumping/booster systems and control panels for municipal and industrial clients (SAP).
 * **Robotics Teacher** – Estudio de Innovación · *Jul – Dec 2023*. 110 students.
 * **Research Assistant** – ESPOL · *2022 – 2023*. Sensailor autonomous sailboat; intelligent manufacturing systems.

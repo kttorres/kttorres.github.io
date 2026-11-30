@@ -54,11 +54,11 @@ redirect_from:
   * Benchmark of 15 YOLO variants for real-time crack/spalling detection; UAV photogrammetry campaigns; 3D point clouds.
   * DJI Matrice 100, Crazyflie 2.x and Tello platforms; EMG (Myo) and EEG (Emotiv EPOC+) acquisition.
   * 21-camera OptiTrack calibration and hand-gesture dataset for HRI; PCB/embedded hardware; 3D printing and laser cutting; Air Quality Monitoring Totem; NFC/QR inventory system; AR fire-safety training system.
-  * Lab lead of the Robotics Laboratory and the Visualization Laboratory at CTI.
-  * Led 12 multidisciplinary research projects. Supervisor: Dra. María I. Mera.
+  * Technical lead of the Robotics and Visualization Laboratories (equipment, operation and user support).
+  * Supervised 12 projects of lab assistants, interns and thesis students, plus internal lab projects, on behalf of the lab director (Dr. María I. Mera).
 
 * **Project Engineer** – **KSB**, *Guayaquil, Ecuador*, Jan 2024 – Aug 2024
-  * Engineering projects (USD 10k–50k) for municipal and industrial clients using SAP; pumps, booster systems and control panels; supplier and stakeholder negotiation.
+  * Designed pumping systems and control panels and prepared the technical-economic proposals for municipal and industrial clients (USD 10k–50k each).
 
 * **Robotics Teacher** – **Estudio de Innovación**, *Guayaquil, Ecuador*, Jul 2023 – Dec 2023
   * Hardware fundamentals and programming for 110 students; projects from concept to prototype.
