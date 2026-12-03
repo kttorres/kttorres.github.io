@@ -54,7 +54,7 @@ redirect_from:
   * Benchmark of 15 YOLO variants for real-time crack/spalling detection; UAV photogrammetry campaigns; 3D point clouds.
   * DJI Matrice 100, Crazyflie 2.x and Tello platforms; EMG (Myo) and EEG (Emotiv EPOC+) acquisition.
   * 21-camera OptiTrack calibration and hand-gesture dataset for HRI; PCB/embedded hardware; 3D printing and laser cutting; Air Quality Monitoring Totem; NFC/QR inventory system; AR fire-safety training system.
-  * Technical lead of the Robotics and Visualization Laboratories (equipment, operation and user support).
+  * Technical lead, under the lab director, of three laboratories: Rapid Prototyping, Visualization, and Robotics (formerly Smart Environments Technologies) – equipment, operation and support for users’ projects.
   * Supervised 12 projects of lab assistants, interns and thesis students, plus internal lab projects, on behalf of the lab director (Dr. María I. Mera).
 
 * **Innovacción Project – Winning Team** – **i3lab, ESPOL**, ongoing
