@@ -57,6 +57,10 @@ redirect_from:
   * Technical lead of the Robotics and Visualization Laboratories (equipment, operation and user support).
   * Supervised 12 projects of lab assistants, interns and thesis students, plus internal lab projects, on behalf of the lab director (Dr. María I. Mera).
 
+* **Innovacción Project – Winning Team** – **i3lab, ESPOL**, ongoing
+  * Winners of ESPOL’s innovation program “Innovacción” (6th ed.) with a solution that helps us act as ambassadors of ESPOL, Guayaquil and Ecuador.
+  * Manage a large part of the project budget, including hiring and the development of an application.
+
 * **Project Engineer** – **KSB**, *Guayaquil, Ecuador*, Jan 2024 – Aug 2024
   * Designed pumping systems, control panels and valve arrangements in response to client requirements, and prepared the technical-economic proposals for municipal and industrial clients (USD 10k–50k per proposal).
 
