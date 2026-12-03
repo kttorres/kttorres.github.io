@@ -58,7 +58,7 @@ redirect_from:
   * Supervised 12 projects of lab assistants, interns and thesis students, plus internal lab projects, on behalf of the lab director (Dr. María I. Mera).
 
 * **Project Engineer** – **KSB**, *Guayaquil, Ecuador*, Jan 2024 – Aug 2024
-  * Designed pumping systems and control panels and prepared the technical-economic proposals for municipal and industrial clients (USD 10k–50k each).
+  * Designed pumping systems, control panels and valve arrangements in response to client requirements, and prepared the technical-economic proposals for municipal and industrial clients (USD 10k–50k per proposal).
 
 * **Robotics Teacher** – **Estudio de Innovación**, *Guayaquil, Ecuador*, Jul 2023 – Dec 2023
   * Hardware fundamentals and programming for 110 students; projects from concept to prototype.
