@@ -52,7 +52,7 @@ I am a **Mechatronics Engineer** (ESPOL, 2023), **Teaching Technician** at the F
 * **Project Engineer** – KSB · *Jan – Aug 2024*. Pumping/booster systems and control panels for municipal and industrial clients (SAP).
 * **Robotics Teacher** – Estudio de Innovación · *Jul – Dec 2023*. 110 students.
 * **Research Assistant** – ESPOL · *2022 – 2023*. Sensailor autonomous sailboat; intelligent manufacturing systems.
-* **R&D Assistant** – Robotilsa S.A. · *Feb – Jul 2022*. Robotic arms and automated systems, mining-sector devices, PCBs, computer vision.
+* **R&D Assistant** – Robotilsa S.A. · *Feb – Jul 2022*. Custom drone with computer vision (rock mineral classification), mining-sector devices, PCBs.
 
 ## Awards
 SALA Scholarship (2026) · Winner, ESPOL innovation programme *Innovacción* (6th ed.) · Winner speaker, MINKA 2025 · IdeaCamp Science & Technology accreditation · First female President of the AI Club (CIAP) · Best Embedded Systems Project (ESPOL) · IB Diploma.

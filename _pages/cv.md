@@ -74,7 +74,7 @@ redirect_from:
   * Sensailor autonomous sailboat (LiDAR + vision, path planning on NVIDIA Jetson); intelligent manufacturing systems with Industrial Internet platforms. Supervisor: Dr. Marcelo Fajardo.
 
 * **R&D Assistant** – **Robotilsa S.A.**, *Guayaquil, Ecuador*, Feb 2022 – Jul 2022
-  * Robotic arms and automated systems; air-quality monitor and peristaltic pump for mining; OpenCV rock classification; PCB design (Altium, KiCad, Proteus).
+  * Assembled and calibrated a custom drone and developed its computer vision (OpenCV classification of mineral content in rocks); air-quality monitor and peristaltic pump for mining; PCB design (Altium, KiCad, Proteus).
 
 ---
 
