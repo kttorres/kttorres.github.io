@@ -17,9 +17,9 @@ I am a **Mechatronics Engineer** (ESPOL, 2023), **Teaching Technician** at the F
 * **Aug 2026** – Poster and live drone demo of **ARIES** at the ESPOL research exhibition (Decanato de Investigación).
 * **2026** – Awarded the **SALA Scholarship** (Summit of AI in Latin America).
 * **Apr 2026** – Started as **Teaching Technician** at FIEC-ESPOL: Embedded Systems, Telematics Systems Programming, Telemetry and Cyber-Physical Systems.
-* **2025** – **ARIES** published in the ACM UbiComp/ISWC 2025 Companion; *It's a Big Tiny(ML) World in Industry 4.0 and 5.0* at ICACS 2025.
+* **2025** – **ARIES** published in the ACM UbiComp/ISWC 2025 Companion; *It's a Big Tiny(ML) World in Industry 4.0 and 5.0* presented virtually at ICACS 2025 (Bangkok).
 * **2025** – Winner speaker at **MINKA 2025**, Andean–Norandino Workshop on Collective Robotics. Certified UAV remote pilot (DGAC Ecuador).
-* **2024** – Poster at the **IBM IEEE CAS/EDS AI Compute Symposium**, Yorktown Heights, NY.
+* **2024** – Poster at the **IBM IEEE CAS/EDS AI Compute Symposium** (virtual participation), Yorktown Heights, NY.
 
 ---
 
