@@ -61,6 +61,9 @@ redirect_from:
   * Winners of ESPOL’s innovation program “Innovacción” (6th ed.) with a solution that helps us act as ambassadors of ESPOL, Guayaquil and Ecuador.
   * Manage a large part of the project budget (about USD 20k), including hiring and the development of an application.
 
+* **Research Collaborator – Forest Mapping with Drones** – **CIDIS, ESPOL**, Oct – Dec 2025
+  * Orthomosaic map of a forest area from drone images; review of tree-detection methods (YOLO, DeepForest, Detectree2).
+
 * **Project Engineer** – **KSB**, *Guayaquil, Ecuador*, Jan 2024 – Aug 2024
   * Designed pumping systems, control panels and valve arrangements in response to client requirements, and prepared the technical-economic proposals for municipal and industrial clients (USD 10k–50k per proposal).
 

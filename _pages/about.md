@@ -40,6 +40,7 @@ I am a **Mechatronics Engineer** (ESPOL, 2023), **Teaching Technician** at the F
 | [Motion capture & biosignals](/portfolio/optitrack-dataset/) | 21-camera OptiTrack, Myo EMG, Emotiv EEG | Photos, video |
 | [Rapid prototyping](/portfolio/rapid-prototyping/) | PCBs, 3D printing, laser cutting, prostheses & orthoses | Prototypes |
 | [Myoelectric prosthesis](/portfolio/myoelectric-prosthesis/) | EMG + PPG sensor fusion, 93% accuracy | Journal paper |
+| [Forest mapping with drones](/portfolio/forest-mapping/) | Orthomosaic, tree-detection review (CIDIS, 2025) | Map |
 | [Sensailor](/portfolio/sensailor/) | LiDAR + vision, path planning on Jetson | Springer chapter |
 
 ---
