@@ -33,6 +33,7 @@ I am a **Mechatronics Engineer** (ESPOL, 2023), **Teaching Technician** at the F
 ## Featured projects
 | Project | Highlights | Evidence |
 |---|---|---|
+| [Robotic manipulators](/portfolio/robotic-manipulators/) | Pick-and-place with Mitsubishi RV-2AJ, KUKA robot cell (FlexSim), Franka Panda in ROS/Gazebo | Screenshots, code, PDF |
 | [ARIES – multi-UAV inspection](/portfolio/aries/) | DJI Matrice 100 + Crazyflie swarm, PyBullet, MAPPO + LSTM + shield (Ray RLlib, ~8M steps), frontier exploration | Videos, training curves, maps |
 | [Defect detection with YOLO](/portfolio/defect-detection/) | 15 YOLO variants benchmarked, field UAV flights | Field and onboard videos |
 | [3D point clouds](/portfolio/point-cloud/) | Indoor reconstruction, CloudCompare | Video |
