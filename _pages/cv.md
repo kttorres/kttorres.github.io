@@ -19,6 +19,8 @@ redirect_from:
 
   **ESPOL - Escuela Superior Politécnica del Litoral**, *Guayaquil, Ecuador, 2023*
     * Focus on **robotics**, **AI**, and **Healthcare**.
+    * Coursework – Flexible Manufacturing Systems: simulated a robot-centred cell with a **KUKA KR Quantec** arm in **FlexSim** to automate packaging at a real cable factory (Andes Cables): +13% daily output and payback of about 2 years (team project, [video](https://youtu.be/tjZmUPMd0J0)).
+    * Coursework – Mobile and Articulated Robots: commanded joint trajectories of a **Franka Emika Panda** arm in **ROS/Gazebo**.
 
 * **Certified UAV Remote Pilot**
 
