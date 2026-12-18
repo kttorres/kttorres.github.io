@@ -23,7 +23,7 @@ ARIES combines a single UAV for exterior reconnaissance with a cooperative swarm
 <video controls muted loop playsinline preload="metadata" poster="/images/projects/crazyflie-test-poster.jpg" style="width:100%;max-width:820px"><source src="/files/videos/crazyflie-test.mp4" type="video/mp4"></video>
 
 ### 1. Simulation environments (PyBullet)
-Custom PyBullet arenas with obstacles and indoor layouts are used to train and validate the swarm before real flights.
+Custom PyBullet arenas with obstacles and indoor layouts, configured to mirror indoor physics and the drones’ sensors, are used to plan and test the swarm’s exploration.
 
 <video controls muted loop playsinline preload="metadata" poster="/images/projects/aries-multi-uav-pybullet-poster.jpg" style="width:100%;max-width:820px"><source src="/files/videos/aries-multi-uav-pybullet.mp4" type="video/mp4"></video>
 
@@ -32,7 +32,7 @@ Custom PyBullet arenas with obstacles and indoor layouts are used to train and v
 <video controls muted loop playsinline preload="metadata" poster="/images/projects/aries-multi-uav-pybullet-2-poster.jpg" style="width:100%;max-width:820px"><source src="/files/videos/aries-multi-uav-pybullet-2.mp4" type="video/mp4"></video>
 
 ### 2. Multi-agent reinforcement learning (MAPPO + LSTM + safety shield)
-A shared PPO policy (MAPPO) with LSTM memory and a safety shield was trained with **Ray RLlib / Tune** for ~8M environment steps. Training curves (episode reward max / mean / min) from several runs:
+After the paper, I extended the simulation with multi-agent reinforcement learning: a shared PPO policy (MAPPO) with LSTM memory and a safety shield was trained with **Ray RLlib / Tune** for ~8M environment steps. Training curves (episode reward max / mean / min) from several runs:
 
 ![MAPPO training run](/images/projects/mappo-training-run-c.png)
 ![MAPPO training run](/images/projects/mappo-training-run-a.png)
